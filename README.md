@@ -3,7 +3,7 @@
     python run_pipeline.py     
     streamlit run dashboard.py
 
-Mmebers:
+Members:
 - Mahilum, Xavier Neo
 - Ventura, Allen Floro Zachariah
 - Zamoranos, Genetyron
